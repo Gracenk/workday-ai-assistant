@@ -1,50 +1,97 @@
-# Workday AI Assistant
+# AI Workplace Productivity Assistant 💜💙
 
-Build a modern, responsive SaaS web app called AI Workplace Productivity Assistant using a clean purple and blue color scheme.
+## 1. Project Overview
 
-Create a professional dashboard with sidebar navigation and three main AI tools:
+The **AI Workplace Productivity Assistant** is a modern, responsive web application designed to help professionals save time and improve workplace productivity using Artificial Intelligence (AI).
 
-Smart Email Generator: Generate personalized, professional emails from user instructions. Include Formal, Friendly and Persuasive tones.
+The application provides tools that assist users with writing professional emails, summarising meeting notes and conducting research. It aims to reduce repetitive tasks and make everyday workplace activities easier and more efficient.
 
-Meeting Notes Summarizer: Summaries uploaded or pasted meeting notes and extract key points, decisions, action items and deadlines.
+## 2. Features Implemented
 
-AI Research Assistant: Research and summarise user-provided topics or articles, providing relevant insights and recommendations.
+### Smart Email Generator
+- Generates professional emails based on user instructions.
+- Supports three writing tones: Formal, Friendly and Persuasive.
+- Allows users to edit and copy generated emails.
 
-Important requirements:
+### Meeting Notes Summarizer
+- Summarises lengthy meeting notes.
+- Extracts important discussion points.
+- Identifies decisions and action items.
+- Highlights deadlines and responsibilities.
 
-AI responses must be dynamic, relevant and generated from the user's actual input, not generic pre-written templates.
+### AI Research Assistant
+- Summarises topics and user-provided articles.
+- Provides relevant insights and recommendations.
+- Helps users understand information more efficiently.
 
-Include editable outputs and copy buttons.
+### Dashboard and Interface
+- Modern dashboard design.
+- Purple and blue colour theme.
+- Sidebar navigation.
+- Responsive layout for different screen sizes.
+- Editable AI-generated outputs.
+- Responsible AI disclaimer.
 
-Use structured AI prompts for accurate results.
+## 3. Technologies and Tools Used
 
-Add loading indicators, error handling and a responsible AI disclaimer.
+- **Lovable AI:** Used to design and develop the application.
+- **React:** Frontend user interface.
+- **TypeScript:** Application development and type safety.
+- **Tailwind CSS:** Styling and responsive design.
+- **Lucide Icons:** Interface icons.
+- **AI Prompts:** Structured instructions for AI-powered tasks.
+- **GitHub:** Source code management and project hosting.
 
-Make the interface mobile-friendly and visually appealing.
+*Note: Confirm the actual technologies used in your generated project before submission. Genuine AI-generated responses require an AI service or API connection.*
 
-Use frontend-only functionality with no database, backend or authentication.
+## 4. Setup Instructions
 
-Do not use mock AI responses. Clearly indicate if a real AI connection is required and cannot be provided without an API.
+Follow these steps to run the project locally:
 
-Keep the design simple, modern and professional.
+### Step 1: Clone the repository
 
-This project was built with [Lovable](https://lovable.dev).
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
 
-## Build with Lovable
+### Step 2: Open the project folder
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/ae0baaec-ce3a-47b8-ad2d-80cf3a37923d).
+```bash
+cd ai-workplace-productivity-assistant
+```
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+### Step 3: Install dependencies
 
-## Development
+```bash
+npm install
+```
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+### Step 4: Start the development server
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+```bash
 npm run dev
 ```
+
+### Step 5: Open the application
+
+Open the local URL displayed in your terminal, usually:
+
+```text
+http://localhost:5173
+```
+
+## Responsible AI Disclaimer
+
+AI-generated content should always be reviewed for accuracy before being used or shared. Users should avoid entering confidential or sensitive workplace information.
+
+## Project Purpose
+
+This project demonstrates how Artificial Intelligence can improve workplace productivity by simplifying communication, organising meeting information and supporting research activities.
+
+## Author
+
+**Grace Nkabinde**
+
+## License
+
+This project is created for educational and demonstration purposes.
