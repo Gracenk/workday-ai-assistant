@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Architecture
+- All AI calls go through src/routes/api/generate.ts (streams plain text) using @lovable.dev/ai-gateway; prompts are built server-side in src/lib/prompts.ts. Why: keeps the API key off the client and prompts structured.
+- No database or auth; nothing is persisted. Why: user requirement.
